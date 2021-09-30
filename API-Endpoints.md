@@ -11,21 +11,21 @@ Use `https://saityno-projektas-nyqcd.ondigitalocean.app` before every endpoint.
   * `/api/themes`
   * `/api/themes/{number}`
   * `/api/themes/{number}/posts`
-  * `/api/themes/{number}/posts/{string}`
-  * `/api/themes/{number}/posts/{string}/comments`
-  * `/api/themes/{number}/posts/{string}/comments/{string}`
+  * `/api/themes/{number}/posts/{number}`
+  * `/api/themes/{number}/posts/{number}/comments`
+  * `/api/themes/{number}/posts/{number}/comments/{number}`
 
 * POST Requests: 
   * `/api/themes`
   * `/api/themes/{number}/posts/`
-  * `/api/themes/{number}/posts/{string}/comments`
+  * `/api/themes/{number}/posts/{number}/comments`
 
 * PATCH Requests: 
   * `/api/themes/{number}`
-  * `/api/themes/{number}/posts/{string}`
-  * `/api/themes/{number}/posts/{string}/comments/{string}`
+  * `/api/themes/{number}/posts/{number}`
+  * `/api/themes/{number}/posts/{number}/comments/{number}`
 
 * DELETE Requests:
   * `/api/themes/{number}`
-  * `/api/themes/{number}/posts/{string}`
-  * `/api/themes/{number}/posts/{string}/comments/{string}`
+  * `/api/themes/{number}/posts/{number}`
+  * `/api/themes/{number}/posts/{number}/comments/{number}`
